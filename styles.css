@@ -2,16 +2,15 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
-body {overflow-x: hidden;
-    background-color: #151515;
-    width: 100vw;
-    height: 100vh;
+body {
+    background-color: #ffffff;
+    width: 100%;
+    height: 100%;
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 nav {
-    width: 100vw;
+    width: 100%;
     background-color: rgba(22, 22, 23, 0.8);
     backdrop-filter: saturate(180%) blur(20px);
 
@@ -29,36 +28,29 @@ nav {
     color: white;
     column-gap: 2rem;
 }
+nav ul,
 .nav-links a,
-ul,
-li {
-    letter-spacing: -0.374px;
+.nav-links li {
     font-size: 12px;
     line-height: 12px;
     font-weight: 400;
-    text-decoration: none;
     color: white;
-    /* padding: 14px 20px; */
     display: block;
 }
-.search-cart {
-    column-gap: 2rem;
-    display: flex;
-}
-nav i {
+
+nav ul i {
+    font-size: 1rem;
     color: white;
 }
 section {
-
+    width: 100%;
+    height: 85vh;
 }
-.dark{
-    background-color: black;
+#dark {
     color: white;
 }
 
 .hero-img {
-    height: 580px;
-    /* width: 90%; */
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -83,31 +75,38 @@ section {
     column-gap: 1rem;
 }
 button {
-    margin-top: 3vh;
-    background-color: #0071e3;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 20px;
-    font-size: 16px;
-    cursor: pointer;
+  margin-top: 3vh;
+  background-color: #0071e3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
-a {
-    text-decoration: none;
-    color: white;
-    font-weight: 500;
+
+button a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
 }
+
+button:hover {
+  background-color: #0077ed;
+}
+
 .btn-hover {
-    background-color: transparent;
-    border: 1px solid #0077ed;
+  background-color: transparent;
+  border: 1px solid #0077ed;
+  color: #0077ed;
 }
-.btn-hover a {
-    color: #0077ed;
-}
-.btn-hover a:hover {
-    color: #ffffff;
-}
+
 .btn-hover:hover {
-    background-color: #0077ed;
-    transition: background-color 0.3s ease;
+  background-color: #0077ed;
+  color: white;
+}
+
+.btn-hover:hover a {
+  color: white;
 }
